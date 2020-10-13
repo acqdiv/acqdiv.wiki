@@ -24,7 +24,7 @@
 
 ### Get R object [Optional]
 * Install R: [https://cran.r-project.org/mirrors.html](https://cran.r-project.org/mirrors.html)
-* Add R to Path: Environment variables -> user variables -> Path -> edit -> "C:\Program Files\R\R-4.0.2\bin" 
+* Add R to Path: Environment variables -> user variables -> Path -> edit -> new -> "C:\Program Files\R\R-4.0.2\bin" 
 * Install dependencies:
 ```
 R
