@@ -24,11 +24,12 @@
 
 ### Get R object [Optional]
 * Install R: [https://cran.r-project.org/mirrors.html](https://cran.r-project.org/mirrors.html)
-* Add R to Path: Environment variables -> user variables -> Path -> edit -> "C:\Program Files\R\R-4.0.2\bin\R" 
+* Add R to Path: Environment variables -> user variables -> Path -> edit -> "C:\Program Files\R\R-4.0.2\bin" 
 * Install dependencies:
 ```
 R
-install. packages("RSQLite")
+install.packages("RSQLite")
+install.packages("rlang")
 ```
 * Navigate to `\src\acqdiv\database`
 * Run R script: `Rscript sqlite_to_r.R \absolute\path\to\sqlite-DB`
